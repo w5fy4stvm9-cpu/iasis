@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the original work by **hydazz** (GitHub: [hydazz](https://github.com/hydazz)), from [hydazz/iasis](https://github.com/hydazz/iasis). All credit for the original project goes to the author. This copy is being developed further by Hamedo Dev (حميدو ديف). The original LICENSE (Apache-2.0) is kept unchanged.
+
 # Iasis
 
 Iasis is an open-source 5-port USB-C hub with 10 Gbps connectivity, USB Power Delivery (PD) and per-port power control. This was built to prepare batches of Apple devices for (re)deployment. The hub handles DFU entry and the host runs the revives and restores.
