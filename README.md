@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [hydazz](https://github.com/hydazz) project's [iasis](https://github.com/hydazz/iasis). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original Apache-2.0 license is kept unchanged.
+
 > **Credit:** This is a copy of the original work by **hydazz** (GitHub: [hydazz](https://github.com/hydazz)), from [hydazz/iasis](https://github.com/hydazz/iasis). All credit for the original project goes to the author. This copy is being developed further by Hamedo Dev (حميدو ديف). The original LICENSE (Apache-2.0) is kept unchanged.
 
 # Iasis
